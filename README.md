@@ -31,7 +31,7 @@ Because internal quick-commerce refund logs are proprietary, this project uses a
 
 ---
 
-## 3. Layer 2: Database Design & Data Hygiene (`03_data_cleaning.sql`)
+## 3. Layer 2: Database Design & Data Hygiene (`05_data_cleaning.sql`)
 
 All 6 tables were loaded into **MySQL 8** with enforced Primary Keys, Foreign Keys, and composite indexes (`(user_id, order_ts)`, `store_id`, `order_id`). Rather than destructively deleting raw logs, a clean analytical view (`vw_clean_complaints`) was built on top of `complaints`:
 
@@ -42,7 +42,7 @@ All 6 tables were loaded into **MySQL 8** with enforced Primary Keys, Foreign Ke
 
 ---
 
-## 4. Key SQL Findings (`04_deep_dive_analysis.sql`)
+## 4. Key SQL Findings (`06_deep_dive_analysis.sql`)
 
 ### Finding 1: Two Dark Stores Drive 46.4% of Total Refund Burn
 Using `LEFT JOIN` denominator protection, `DENSE_RANK()`, and cumulative Pareto window functions (`SUM() OVER()`):
