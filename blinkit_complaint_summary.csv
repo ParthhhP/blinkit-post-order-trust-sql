@@ -1,0 +1,8 @@
+complaint_theme,review_count,pct_of_tagged,avg_thumbs_up,weighted_impact
+late_cancel_rider,417,39.8,0.64,682
+refund_support_friction,324,30.9,0.83,594
+app_ux_bugs,303,28.9,0.98,601
+payment_fees_pricing,237,22.6,0.73,409
+damaged_tampered,103,9.8,0.53,158
+missing_wrong_mdnd,76,7.3,0.53,116
+stale_expired_quality,73,7,1.04,149
